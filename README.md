@@ -43,7 +43,8 @@ Gift_SpotifyClone-main/
 1. **Tải dự án về máy**:
    ```bash
    git clone https://github.com/DrGifter/Gift_SpotifyClone.git
-   ```
+   ```<img width="944" height="2048" alt="944583803_2589089271612146_6703962287784342933_n" src="https://github.com/user-attachments/assets/0a748d1f-dff1-4991-b1e9-b7022bde00d4" />
+
 2. **Mở dự án**:
    Mở file `index.html` trực tiếp trên trình duyệt của bạn (Chrome, Edge, Firefox, etc.).
 3. **Thưởng thức**:
@@ -59,5 +60,5 @@ Thiết kế và phát triển bởi **Dr.Gifter**.
 >Nếu cảm thấy thích thú, bạn có thể ủng hộ mình thông qua tài khoản này, để mình có thêm động lực tạo ra nhiều thứ hay hơn
 
 <div align="center">
-  <img width="500" height="500" alt="stk" src="https://github.com/user-attachments/assets/3c1ef5a5-1457-4422-b764-360e87249c35" />
+<img width="944" height="2048" alt="944583803_2589089271612146_6703962287784342933_n" src="https://github.com/user-attachments/assets/0a748d1f-dff1-4991-b1e9-b7022bde00d4" />
 </div>
